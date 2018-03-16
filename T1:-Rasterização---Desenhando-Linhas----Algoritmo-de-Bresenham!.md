@@ -8,7 +8,7 @@ Para esta atividade nos foi fornecido um _framework_ desenvolvido pelo professor
 
 # Primeira Parte - Desenhando pixels
 
-Primeiro criamos classes para cor, e as primitivas ponto, linha e triângulo para uma melhor modularização do código.
+Primeiro criamos classes para cor, e as primitivas: ponto, linha e triângulo para uma melhor modularização do código.
 
 Desenvolvemos a função PutPixel que tem como objetivo rasterizar um ponto na tela:
     
