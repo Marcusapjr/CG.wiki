@@ -23,34 +23,39 @@ Desenvolvemos a função PutPixel que tem como objetivo rasterizar um ponto na t
 
 Pintamos dois pixels na tela:
 
-    Point p1(5, 2, red);
+    Point p1(5, 2, red); 
     Point p2(6, 4, blue);
     
     PutPixel(p1);
     PutPixel(p2);
 
-![](https://imgur.com/TFGO70j)
+![](https://i.imgur.com/TFGO70j.png)
 
 ## Segundo teste
 
 Desenhando pixels aleatórios na tela:
 
-    	Point p(rand()%512,rand()%512, Color( rand()%255, rand()%255, rand()%255, 255));
-	PutPixel(p);
+    Point p(rand()%512,rand()%512, Color( rand()%255, rand()%255, rand()%255, 255));
+    PutPixel(p);
 
 Como a tela é atualizada continuamente, e a posição do pixel muda aleatoriamente, o programa continua pintando pixels.
 
-![](https://imgur.com/ERDtfqU)
+![](https://i.imgur.com/ERDtfqU.png)
 
 
+# Segunda Parte: Desenhando Linhas
 
-# Dificuldades e Melhorias
 
-## Coisas a melhorar
+## Dificuldades e Melhorias
+
+### Coisas a melhorar
 
 As classes das primitivas podem ser melhor otimizadas.
 
-## T1:
+### T1:
 Um problema com as classes inicialmente fazia com que todos os pixel fossem pintados com a cor branca
 
-![](https://imgur.com/oWPbC3r)
+![](https://i.imgur.com/oWPbC3r.png)
+
+
+#Referências e Bibliografia
